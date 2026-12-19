@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ 引流问答 · 泵械创新思考者</title>
+<meta name="description" content="齿轮传动、行星与摆线减速器、油泵、DFMEA、尺寸链、公差配合、CMM/SPC 等 22 条工程问答，按 WorkBuddy 专家与技能分组，并给出配套工具与体验入口。">
+<link rel="canonical" href="https://me-innovation.github.io/faq.html">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "#faq-page",
+  "name": "泵械创新思考者 · WorkBuddy 专家与技能 FAQ",
+  "inLanguage": "zh-CN",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "行星轮系配齿后怎么校验装配条件？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "按传动比确定太阳轮/齿圈齿数后，校验邻接条件（相邻行星轮中心距大于齿顶圆半径之和）、装配条件（齿数和能被行星轮数整除）与同心条件。「机械传动&传动设计专家」可生成圆柱/蜗杆/行星 NGW/少齿差 K-H-V 四型配齿候选表并逐条自校验，随后用「行星齿轮减速器设计与三维建模」技能出 STEP 与校核报告。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "传动比 60 的行星减速器选单级还是双级？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "一般 i≤15 建议单级 NGW，15<i≤20 可考虑复合行星或双级，i>20 优先双级串联，还要看轴向长度与安装约束。先让「机械传动&传动设计专家」做构型与布置空间评估，确认后用「行星齿轮减速器设计与三维建模」技能自动选齿并出三维模型。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "机器人 RV 减速器客户需求怎么转方案？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "客户只需给减速比、额定扭矩、输入转速和目标寿命。「摆线针轮减速器设计」技能反演推荐紧凑型、轻量型、长寿命型三种几何互不相同的最优方案，客户选定后导出摆线轮/针齿/凸轮轴/输出轴四类 STEP 与 9 页计算报告 PPT。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "摆线轮与针齿一侧干涉一侧脱开怎么排查？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "先区分相位问题还是修形间隙问题：相位应在零修形副本上按 180° 或 −180/Zc 复核，修形合法间隙用 g_min 报告，不能用满径针齿验证误判脱开。「摆线针轮减速器设计」技能支持实体级判定具体是哪片盘、哪几根针齿出问题。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "内啮合齿轮泵排量怎么算？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "外啮合近似 V=2π·m²·z·b；内啮合与摆线泵用密封腔面积差法 V=(A_outer−A_inner)·b·n₂/(n₁·1000)。几何比例固定时 V ∝ e²·b，可反求偏心距命中目标排量，实际按 GB/T 7936 零压截距法核算。可问「油泵技术专家」并配合本站油泵型线设计软件出图。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "理论排量与 GB/T 7936 实测排量该用哪个？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "先从齿形几何算理论排量 Vi,th，再按 GB/T 7936 常温零压截距回归得实测排量 Vi,meas；两者偏差在 5% 内时用理论值作容积效率基线，超出则优先实测值。缺少理论排量记录时按法规计算校核兜底。「油泵技术专家」内置这条 5% 规则。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "叶片泵侧板气蚀的诱因是什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "入口真空度不足、溶解空气析出、清洁度不达标是三类主因，空化与磨粒磨损联合作用会显著加剧磨损。可用流量脉动、振动与温度监测，并用 CFD 预测侵蚀区域。「油泵技术专家」可给出失效树与对策。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "内啮合齿轮泵月牙板快速换向磨损怎么判根因？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "从月牙板与齿轮相对运动、油膜建立条件、换向冲击与污染颗粒四条线索建失效树，结合硬度匹配与表面处理选择矩阵验证。「油泵技术专家」内置月牙板磨损与涂层剥落机理库，可按症状→机理→根因→对策→验证流程输出。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "SPC 统计过程能力 Cp/Cpk 怎么判异？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "先确认取样方案、正态性、稳定性与 MSA（GR&R）合格，再区分均值偏移（Ca 问题）与波动过大（Cp 问题），分别做中心调整或公差/工艺改进，并用 X̄-R / I-MR 控制图监控长期稳定性。「产品精益改善与降本专家」具备六西格玛黑带能力，可按 DMAIC 逐阶段给出 VOC→CTQ、根因、控制计划与 ROI 测算；本站 CMM 测量分析工具负责统计 Cp/Cpk 与趋势。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "产品不良率 3% 的 DMAIC 项目怎么走？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "按定义—测量—分析—改进—控制五阶段推进：先把 VOC 转 CTQ，确认 MSA 合格，再用根因工具定位关键少数 X，最后落控制计划。「产品精益改善与降本专家」可逐阶段给出交付物与 ROI 测算。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "VAVE 降本机会怎么量化？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "先做功能—成本匹配，识别七类浪费与价值流中的非增值环节，再把每个 VAVE 提案按年产量、单件节约与一次性投入算 ROI，并按 RAG 分级排序。「产品精益改善与降本专家」输出机会清单和带活公式的 Excel。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "轴孔配合怎么判间隙、过盈还是过渡？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "先选基准制（通常基孔制），再按公差带代号查上下偏差，计算最大/最小间隙或过盈，结合装配温度与材料屈服校核。「形位公差与制造应用专家」给出符合现行标准的极限计算、验证方法与技术评审报告，配合公差配合选型软件算压装行程与压力区间。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "图纸放行前要确认哪些形位公差？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "重点确认基准体系与基准面精度、关键配合面的形状/位置度、测量可达性与公差累积是否闭合。「形位公差与制造应用专家」可直接给出可采纳的设计建议清单。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "CMM 报告 Cp/Cpk 低于 1.33 怎么处理？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CMM 报告与过程能力判异归口「产品精益改善与降本专家」：先确认取样方案、正态性、稳定性与 MSA（GR&R）是否合格，再区分均值偏移（Ca 问题）还是波动过大（Cp 问题），分别做中心调整或公差/工艺改进，并出 SPC 能力报告与趋势图。「形位公差与制造应用专家」负责公差带、尺寸链与图纸放行口径。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "尺寸链 RSS 贡献度怎么算？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "极值法 WC：T₀=Σ|cᵢ|·Tᵢ 最保守；统计法 RSS：T₀=√(Σcᵢ²·Tᵢ²)，假设各环独立正态。贡献度 wᵢ=cᵢ²·Tᵢ²/Σcⱼ²·Tⱼ²，按贡献度排序再压缩公差，配合 Cpk→PPM 评估过程能力。依据 GB/T 5847，可用本站尺寸链计算与 BOM 管理软件自动标出 ▲敏感 / ◆关键环。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "三坐标测量数据怎么提取处理？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "从 PC-DMIS/Calypso 输出中解析 Fα 齿形偏差、Fβ 齿向偏差、Fp 齿距累积等特征，再按批次统计 Cp/Cpk 与趋势图。可用「三坐标数据提取处理」技能做数据规整，交给「形位公差与制造应用专家」判异。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "泵试验效率与排量怎么快算？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "按油温、转速、压力分组计算容积/机械/总效率，并用 GB/T 7936 零压截距回归求实测排量，画效率包络辅助泵型选型。「泵试验效率与排量快算」技能做批量快算，「油泵技术专家」解释 5% 规则与选型边界。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "工程图纸 BOM 怎么从 PDF 提取？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "用「工程图纸BOM提取」技能识别 PDF 图纸中的明细栏与标题栏，输出结构化 BOM 表，再与本站「尺寸链计算与 BOM 管理软件」对接做清单管理。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "三类泵的共性失效机理是什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "颗粒污染磨损、气蚀（空化）、接触疲劳是共性机理。内啮合齿轮泵突出内泄漏与浮板磨损补偿失效，叶片泵突出叶片-凸轮环摩擦副与侧板气蚀，摆线泵突出转子间空化与压力脉动。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "齿轮强度 ISO 6336 怎么算？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "接触强度 σ_H=Z_H·Z_ε·√(F_t/(b·d₁)·(u+1)/u·K)，弯曲强度 σ_F=(F_t/(b·m))·Y_Fa·Y_Sa·Y_ε·K。内啮合工况载荷系数可取 K=1.0 作基线，完整校核须结合材料许用应力与实测载荷谱。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "机械设计服务怎么报价才不亏？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "按工时 × 人天单价 + 风险系数 + 知识产权溢价拆分，研发前期（概念/DV/PPAP）与量产支持的计价方式不同。可结合「产品精益改善与降本专家」做成本结构与 ROI 复核。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "电控模块粘接失效怎么分析？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "按胶粘剂分类、表面处理、涂布与固化工艺、热循环匹配四条线建 FTA 故障树，结合物理特性（Tg、模量、CTE、导热/绝缘、耐温耐介质）核对选型是否越界。「电控系统粘胶专家」把近几年实际用胶经验与失效案例做了归纳，可给出选型、工艺与失效应对建议。 体验链接：https://www.workbuddy.cn/share/asset?shareCode=AEuOAo5MWe7ztxWS3WO7LS&sig=84eq9dMVzsns0qwo"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "FTA 故障树分析和 DFMEA 怎么配合？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "DFMEA 从失效模式出发评估 S/O/D 与 AP，FTA 从顶事件反向分解到底事件与逻辑关系，两者可互相校验覆盖度。本站以故障树思路梳理电控粘胶、油泵磨损等场景；可问「电控系统粘胶专家」获取粘接失效树建议，或用失效分析工具落地。 体验链接：https://www.workbuddy.cn/share/asset?shareCode=AEuOAo5MWe7ztxWS3WO7LS&sig=84eq9dMVzsns0qwo"
+      }
+    }
+  ]
+}</script>
+<style>
+:root{--ink:#12263a;--sub:#4a6076;--line:#dbe4ec;--bg:#f6f9fc;--card:#fff;--brand:#0f5c8c;--accent:#c8761b}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg);line-height:1.7}
+.wrap{max-width:960px;margin:0 auto;padding:32px 20px 60px}
+h1{font-size:26px;margin:0 0 6px}h2{font-size:19px;margin:34px 0 12px;padding-bottom:6px;border-bottom:2px solid var(--brand)}
+.lead{color:var(--sub);font-size:14px}.nav a{margin-right:16px;font-size:13px}
+.qa{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-bottom:10px}
+.qa b{color:var(--accent)}.qa p{margin:6px 0;font-size:14px}
+.qa .cta{font-size:12px;color:var(--brand);text-decoration:none;font-weight:600}
+.note{font-size:12px;color:var(--sub);background:#eef4f9;border-left:3px solid var(--brand);padding:10px 14px;border-radius:0 8px 8px 0;margin-top:26px}
+footer{margin-top:36px;font-size:12px;color:var(--sub);text-align:center}
+a{color:var(--brand)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>FAQ：工程问题 → 专家 / 技能 → 工具</h1>
+<p class="lead">22 条常见工程问题，按专家与技能能力分组。每条答案末尾给出对应的 WorkBuddy 专家或技能入口，以及本站配套工具。</p>
+<p class="nav"><a href="index.html">← 返回首页</a><a href="experts.html">专家与技能矩阵 →</a><a href="https://me-innovation.app.workbuddy.host/?sharecode=5X35FW3PW6">完整站点 →</a></p>
+
+<h2>一、齿轮传动与减速器（机械传动&amp;传动设计专家 / 两个重点技能）</h2>
+<div class="qa"><b>问：行星轮系配齿后怎么校验装配条件？</b><p>校验邻接条件（相邻行星轮中心距大于齿顶圆半径之和）、装配条件（齿数和能被行星轮数整除）与同心条件。「机械传动&amp;传动设计专家」可生成四型配齿候选表并逐条自校验，再用「行星齿轮减速器设计与三维建模」出 STEP 与校核报告。</p><a class="cta" href="https://www.workbuddy.cn/share/asset?shareCode=se6LRhkA3ORsOqpUTsksz8&amp;sig=K4itY-mQ5MpK8ndE">召唤机械传动专家 →</a> · <a class="cta" href="https://www.workbuddy.cn/share/asset?shareCode=7Rktd0Duzcq7Av3aEmSQkg&amp;sig=gVWzVST41pZGKRlT">用行星减速器建模技能 →</a></div>
+<div class="qa"><b>问：传动比 60 的行星减速器选单级还是双级？</b><p>i≤15 建议单级 NGW，15&lt;i≤20 可考虑复合行星或双级，i&gt;20 优先双级串联；还要看轴向长度与安装约束。先让专家做构型与布置空间评估，确认后建模。</p><a class="cta" href="https://www.workbuddy.cn/share/asset?shareCode=se6LRhkA3ORsOqpUTsksz8&amp;sig=K4itY-mQ5MpK8ndE">召唤机械传动专家 →</a></div>
+<div class="qa"><b>问：机器人 RV 减速器客户需求怎么转方案？</b><p>给减速比、额定扭矩、输入转速与目标寿命，「摆线针轮减速器设计」技能反演紧凑/轻量/长寿命三方案，选定后导出摆线轮、针齿、凸轮轴、输出轴四类 STEP 与 9 页计算报告 PPT。</p><a class="cta" href="https://www.workbuddy.cn/share/asset?shareCode=M34UhLV1b15aYMiIM5HUQq&amp;sig=W61QzqAAqxV4r7Kx">用摆线针轮减速器设计技能 →</a></div>
+<div class="qa"><b>问：摆线轮与针齿一侧干涉一侧脱开怎么排查？</b><p>相位应在零修形副本上按 180° 或 −180/Zc 复核；修形合法间隙用 g_min 报告，不能用满径针齿验证误判脱开。技能支持实体级判定具体是哪片盘、哪几根针齿出问题。</p><a class="cta" href="https://www.workbuddy.cn/share/asset?shareCode=M34UhLV1b15aYMiIM5HUQq&amp;sig=W61QzqAAqxV4r7Kx">用摆线针轮减速器设计技能 →</a></div>
+<div class="qa"><b>问：齿轮强度 ISO 6336 怎么算？</b><p>接触 σ_H=Z_H·Z_ε·√(F_t/(b·d₁)·(u+1)/u·K)，弯曲 σ_F=(F_t/(b·m))·Y_Fa·Y_Sa·Y_ε·K。内啮合 K 可取 1.0 作基线，完整校核须结合材料许用应力与实测载荷谱。</p><a class="cta" href="experts.html#expert-gear">查看机械传动专家能力边界 →</a></div>
+
+<h2>二、油泵技术（油泵技术专家）</h2>
+<div class="qa"><b>问：内啮合齿轮泵排量怎么算？</b><p>外啮合近似 V=2π·m²·z·b；内啮合与摆线泵用密封腔面积差法 V=(A_outer−A_inner)·b·n₂/(n₁·1000)。几何比例固定时 V ∝ e²·b，可反求偏心距，实际按 GB/T 7936 核算。</p><a class="cta" href="https://www.workbuddy.cn/share/asset?shareCode=yt5T5Wgecb6JpnADmqCRUa&amp;sig=fMX49A_KZ4a_Fudp">召唤油泵技术专家 →</a></div>
+<div class="qa"><b>问：理论排量与 GB/T 7936 实测排量该用哪个？</b><p>偏差在 5% 内时用理论值作容积效率基线，超出则优先实测值；缺少理论排量记录时按法规计算校核兜底。「油泵技术专家」内置这条 5% 规则。</p><a class="cta" href="https://www.workbuddy.cn/share/asset?shareCode=yt5T5Wgecb6JpnADmqCRUa&amp;sig=fMX49A_KZ4a_Fudp">召唤油泵技术专家 →</a></div>
+<div class="qa"><b>问：叶片泵侧板气蚀的诱因是什么？</b><p>入口真空度不足、溶解空气析出、清洁度不达标是三类主因，空化与磨粒磨损联合加剧磨损。可用流量脉动、振动与温度监测，并用 CFD 预测侵蚀区域。</p><a class="cta" href="https://www.workbuddy.cn/share/asset?shareCode=yt5T5Wgecb6JpnADmqCRUa&amp;sig=fMX49A_KZ4a_Fudp">召唤油泵技术专家 →</a></div>
+<div class="qa"><b>问：内啮合齿轮泵月牙板快速换向磨损怎么判根因？</b><p>从相对运动、油膜建立、换向冲击与污染颗粒四条线索建失效树，结合硬度匹配与表面处理矩阵验证；专家内置月牙板磨损与涂层剥落机理库。</p><a class="cta" href="https://www.workbuddy.cn/share/asset?shareCode=yt5T5Wgecb6JpnADmqCRUa&amp;sig=fMX49A_KZ4a_Fudp">召唤油泵技术专家 →</a></div>
+<div class="qa"><b>问：三类泵的共性失效机理是什么？</b><p>颗粒污染磨损、气蚀、接触疲劳是共性机理。内啮合突出内泄漏与浮板补偿失效，叶片泵突出叶片-凸轮环与侧板气蚀，摆线泵突出转子间空化与压力脉动。</p><a class="cta" href="llms-full.txt">查看知识库摘要 →</a></div>
+<div class="qa"><b>问：泵试验效率与排量怎么快算？</b><p>按油温/转速/压力分组算容积、机械与总效率，用 GB/T 7936 零压截距回归求实测排量并画效率包络。「泵试验效率与排量快算」技能批量快算，「油泵技术专家」解释选型边界。</p><a class="cta" href="experts.html">查看技能清单 →</a></div>
+
+<h2>三、精益改善与降本（产品精益改善与降本专家）</h2>
+<div class="qa"><b>问：SPC 的 Cp/Cpk 低于 1.33 怎么处理？</b><p>CMM 报告与过程能力判异归口「产品精益改善与降本专家」：先确认取样、正态性、稳定性与 MSA（GR&amp;R）合格，再区分均值偏移（Ca）或波动过大（Cp），分别做中心调整或公差/工艺改进，并用 X̄-R / I-MR 控制图监控长期稳定性。专家具备六西格玛黑带 DMAIC 能力，可逐阶段给出 VOC→CTQ、根因、控制计划与 ROI 测算。</p><a class="cta" href="https://www.workbuddy.cn/share/asset?shareCode=hSLYhBVDQDhrFiJTvG4bVy&amp;sig=dPCMwY7aEz_9NxD3">召唤精益改善专家 →</a></div>
+<div class="qa"><b>问：产品不良率 3% 的 DMAIC 项目怎么走？</b><p>定义—测量—分析—改进—控制五阶段：VOC 转 CTQ、确认 MSA、根因定位、控制计划。专家逐阶段给交付物与 ROI 测算。</p><a class="cta" href="https://www.workbuddy.cn/share/asset?shareCode=hSLYhBVDQDhrFiJTvG4bVy&amp;sig=dPCMwY7aEz_9NxD3">召唤精益改善专家 →</a></div>
+<div class="qa"><b>问：VAVE 降本机会怎么量化？</b><p>先做功能—成本匹配，识别七类浪费与非增值环节，再按年产量、单件节约与一次性投入算 ROI，按 RAG 分级排序，输出机会清单和活公式 Excel。</p><a class="cta" href="https://www.workbuddy.cn/share/asset?shareCode=hSLYhBVDQDhrFiJTvG4bVy&amp;sig=dPCMwY7aEz_9NxD3">召唤精益改善专家 →</a></div>
+<div class="qa"><b>问：机械设计服务怎么报价才不亏？</b><p>按工时×人天单价+风险系数+知识产权溢价拆分，研发前期与量产支持计价不同；可结合精益改善专家做成本结构与 ROI 复核。</p><a class="cta" href="https://www.workbuddy.cn/share/asset?shareCode=hSLYhBVDQDhrFiJTvG4bVy&amp;sig=dPCMwY7aEz_9NxD3">召唤精益改善专家 →</a></div>
+
+<h2>四、公差、尺寸链与测量（形位公差与制造应用专家）</h2>
+<div class="qa"><b>问：轴孔配合怎么判间隙、过盈还是过渡？</b><p>先选基准制，再按公差带代号查上下偏差，算最大/最小间隙或过盈，结合装配温度与材料屈服校核。专家给极限计算与验证方法，配套公差配合选型软件算压装力。</p><a class="cta" href="https://www.workbuddy.cn/share/asset?shareCode=Obm7awScsGTBcRywn0I9dr&amp;sig=6zUoPv9wki22aqjX">召唤形位公差专家 →</a></div>
+<div class="qa"><b>问：图纸放行前要确认哪些形位公差？</b><p>重点确认基准体系与基准面精度、关键配合面的形状/位置度、测量可达性与公差累积是否闭合；专家可直接给出可采纳清单。</p><a class="cta" href="https://www.workbuddy.cn/share/asset?shareCode=Obm7awScsGTBcRywn0I9dr&amp;sig=6zUoPv9wki22aqjX">召唤形位公差专家 →</a></div>
+<div class="qa"><b>问：CMM 报告归谁解读？</b><p>CMM 报告与过程能力判异归口「产品精益改善与降本专家」：先确认取样、正态性、稳定性与 MSA，再区分均值偏移（Ca）或波动过大（Cp），出 SPC 能力报告与趋势图。「形位公差与制造应用专家」负责公差带、尺寸链与图纸放行口径。</p><a class="cta" href="https://www.workbuddy.cn/share/asset?shareCode=hSLYhBVDQDhrFiJTvG4bVy&amp;sig=dPCMwY7aEz_9NxD3">召唤精益改善专家 →</a></div>
+<div class="qa"><b>问：尺寸链 RSS 贡献度怎么算？</b><p>WC：T₀=Σ|cᵢ|·Tᵢ；RSS：T₀=√(Σcᵢ²·Tᵢ²)；贡献度 wᵢ=cᵢ²·Tᵢ²/Σcⱼ²·Tⱼ²。按贡献度排序再压缩公差，配合 Cpk→PPM 评估能力。依据 GB/T 5847。</p><a class="cta" href="index.html">查看首页公式与软件 →</a></div>
+<div class="qa"><b>问：三坐标测量数据怎么提取处理？</b><p>解析 PC-DMIS/Calypso 输出提取 Fα/Fβ/Fp 特征，按批次统计 Cp/Cpk 与趋势图；用「三坐标数据提取处理」技能规整数据，交给形位公差专家判异。</p><a class="cta" href="experts.html">查看辅助技能 →</a></div>
+<div class="qa"><b>问：工程图纸 BOM 怎么从 PDF 提取？</b><p>用「工程图纸BOM提取」技能识别 PDF 明细栏与标题栏，输出结构化 BOM，再与本站尺寸链与 BOM 管理软件对接。</p><a class="cta" href="experts.html">查看辅助技能 →</a></div>
+
+<h2>五、电控黏胶与 FTA 故障树</h2>
+<div class="qa"><b>问：电控模块粘接失效怎么分析？</b><p>按胶粘剂分类、表面处理、涂布与固化工艺、热循环匹配四条线建 FTA 故障树，结合 Tg、模量、CTE、耐温耐介质核对选型是否越界。「电控系统粘胶专家」归纳了近几年实际用胶经验与脱粘/脆裂/老化案例，可给出选型与工艺建议。</p><a class="cta" href="https://www.workbuddy.cn/share/asset?shareCode=AEuOAo5MWe7ztxWS3WO7LS&amp;sig=84eq9dMVzsns0qwo" target="_blank" rel="noopener">体验电控黏胶专家 →</a></div>
+<div class="qa"><b>问：FTA 故障树分析和 DFMEA 怎么配合？</b><p>DFMEA 从失效模式评估 S/O/D 与 AP，FTA 从顶事件反向分解到底事件，两者互相校验覆盖度。本站以故障树思路梳理电控粘胶、油泵磨损等场景；可问「电控系统粘胶专家」获取粘接失效树建议。</p><a class="cta" href="https://www.workbuddy.cn/share/asset?shareCode=AEuOAo5MWe7ztxWS3WO7LS&amp;sig=84eq9dMVzsns0qwo" target="_blank" rel="noopener">体验电控黏胶专家 →</a></div>
+
+<div class="note">答案中的公式与定量口径来自公开文献与通用工程方法论；专家与技能的能力边界、价格和版本以 WorkBuddy 市场页面为准，工程结论须结合具体工况与台架验证复核。</div>
+
+<footer>
+  <p>泵械创新思考者 · <a href="index.html">首页</a> · <a href="experts.html">专家与技能矩阵</a> · <a href="llms.txt">AI 导览</a> · <a href="https://github.com/Me-innovation/me-innovation.github.io">GitHub 仓库</a></p>
+</footer>
+</div>
+</body>
+</html>

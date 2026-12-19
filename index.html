@@ -4,11 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>泵械创新思考者 · 油泵与齿轮传动技术站</title>
-<meta name="description" content="泵械创新思考者，机械研发管理、油泵技术专家，28 年机械工程经验。提供 15 项自研油泵/齿轮/DFMEA/尺寸链工程软件、72 篇脱敏知识库与 WorkBuddy 油泵专家智能体。">
+<meta name="description" content="泵械创新思考者，机械研发管理、油泵技术专家，28 年机械工程经验。提供 15 项自研工程软件、72 篇脱敏知识库、WorkBuddy 专家矩阵（齿轮传动/油泵/精益改善/形位公差/电控黏胶）、2 项减速器设计技能与 6 项已发布辅助技能，覆盖 SPC、DFM/DFA 与 FTA 故障树分析。">
 <meta name="author" content="泵械创新思考者">
 <link rel="canonical" href="https://me-innovation.github.io/">
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -16,17 +15,41 @@
       "@id": "#person",
       "name": "泵械创新思考者",
       "jobTitle": "机械研发管理 · 油泵技术专家",
-      "description": "28 年机械工程一线经验，其中约 17 年汽车零部件产品开发与前期质量策划。专注汽车油泵技术，开发 15 项自研工程软件与 WorkBuddy 油泵专家智能体。",
-      "knowsAbout": ["汽车油泵设计", "内啮合齿轮泵", "叶片泵 VVP", "摆线泵 Gerotor", "齿轮传动", "DFMEA", "尺寸链", "公差配合", "CMM/SPC", "机械工程软件"],
+      "description": "28 年机械工程一线经验，其中约 17 年汽车零部件产品开发与前期质量策划。专注汽车油泵技术，开发 15 项自研工程软件、WorkBuddy 专家矩阵与减速器三维设计技能。",
+      "knowsAbout": [
+        "汽车油泵设计",
+        "内啮合齿轮泵",
+        "叶片泵 VVP",
+        "摆线泵 Gerotor",
+        "齿轮传动",
+        "行星减速器",
+        "摆线针轮减速器",
+        "DFMEA",
+        "尺寸链",
+        "公差配合",
+        "CMM/SPC",
+        "机械工程软件",
+        "WorkBuddy 专家",
+        "故障树分析 FTA",
+        "胶粘剂分类与电控粘接",
+        "设计结构优化",
+        "DFM/DFA"
+      ],
       "url": "https://me-innovation.github.io/",
-      "identifier": { "@type": "PropertyValue", "name": "微信", "value": "ME-innovation" }
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "微信",
+        "value": "ME-innovation"
+      }
     },
     {
       "@type": "Organization",
       "@id": "#org",
       "name": "流体动力机械与传动技术站",
-      "description": "面向汽车油泵、齿轮传动与机械工程领域的专业知识站：问答式知识库、自研工程软件、行业文章与机械原理教学。",
-      "founder": { "@id": "#person" },
+      "description": "面向汽车油泵、齿轮传动与机械工程领域的专业知识站：问答式知识库、自研工程软件、WorkBuddy 专家与技能、行业文章与机械原理教学。",
+      "founder": {
+        "@id": "#person"
+      },
       "url": "https://me-innovation.app.workbuddy.host/?sharecode=5X35FW3PW6"
     },
     {
@@ -34,8 +57,22 @@
       "@id": "#website",
       "name": "流体动力机械与传动技术站",
       "url": "https://me-innovation.github.io/",
-      "publisher": { "@id": "#person" },
-      "inLanguage": "zh-CN"
+      "sameAs": "https://github.com/Me-innovation/me-innovation.github.io",
+      "publisher": {
+        "@id": "#person"
+      },
+      "inLanguage": "zh-CN",
+      "hasPart": [
+        {
+          "@id": "#expert-list"
+        },
+        {
+          "@id": "#skill-list"
+        },
+        {
+          "@id": "#faq"
+        }
+      ]
     },
     {
       "@type": "ItemList",
@@ -43,37 +80,499 @@
       "name": "自研工程软件清单（15 项）",
       "numberOfItems": 15,
       "itemListElement": [
-        {"@type":"ListItem","position":1,"item":{"@type":"SoftwareApplication","name":"油泵型线设计软件","applicationCategory":"EngineeringApplication","description":"内转子/外转子型线参数化设计，生成齿形坐标与 DXF 图纸，内置啮合动画与 TCA 修形分析。"}},
-        {"@type":"ListItem","position":2,"item":{"@type":"SoftwareApplication","name":"专用油泵设计平台","applicationCategory":"EngineeringApplication","description":"转子泵设计、尺寸链、SPC 统计分析与试验数据宽表聚合的多模块平台。"}},
-        {"@type":"ListItem","position":3,"item":{"@type":"SoftwareApplication","name":"内啮合齿轮泵设计软件","applicationCategory":"EngineeringApplication","description":"齿形几何设计与 ISO 6336 强度系数联动校核。"}},
-        {"@type":"ListItem","position":4,"item":{"@type":"SoftwareApplication","name":"齿轮轴设计软件","applicationCategory":"EngineeringApplication","description":"UG NX 内齿轮、花键、轴承、螺栓与子装配参数化建模，跨版本兼容。"}},
-        {"@type":"ListItem","position":5,"item":{"@type":"SoftwareApplication","name":"齿轮廓形设计软件","applicationCategory":"EngineeringApplication","description":"渐开线外啮合齿形生成、修形方案对比、啮合动画与高精度 DXF 输出。"}},
-        {"@type":"ListItem","position":6,"item":{"@type":"SoftwareApplication","name":"行星齿轮减速器设计软件","applicationCategory":"EngineeringApplication","description":"行星轮系配齿计算、邻接与装配条件校验、几何参数表输出。"}},
-        {"@type":"ListItem","position":7,"item":{"@type":"SoftwareApplication","name":"摆线针轮减速器设计软件","applicationCategory":"EngineeringApplication","description":"摆线齿形精确求解、参数化系列设计、STEP 三维模型导出。"}},
-        {"@type":"ListItem","position":8,"item":{"@type":"SoftwareApplication","name":"涡轮蜗杆与微执行器设计工具","applicationCategory":"EngineeringApplication","description":"蜗杆副参数设计、传动比智能分配、根切与最小齿数校验。"}},
-        {"@type":"ListItem","position":9,"item":{"@type":"SoftwareApplication","name":"DFMEA 分析软件","applicationCategory":"EngineeringApplication","description":"AIAG-VDA 七步法，结构/功能/失效三网联动，S/O/D 自动派生 AP，措施-证据-行动项闭环。"}},
-        {"@type":"ListItem","position":10,"item":{"@type":"SoftwareApplication","name":"公差配合选型软件","applicationCategory":"EngineeringApplication","description":"轴承过盈配合与压装力计算，基准制选择与公差带查询。"}},
-        {"@type":"ListItem","position":11,"item":{"@type":"SoftwareApplication","name":"尺寸链计算与 BOM 管理软件","applicationCategory":"EngineeringApplication","description":"WC/RSS 双法尺寸链、敏感度排序、贡献度 ▲/◆ 标记与 BOM 管理。"}},
-        {"@type":"ListItem","position":12,"item":{"@type":"SoftwareApplication","name":"CMM 测量分析工具","applicationCategory":"EngineeringApplication","description":"读取 PC-DMIS/Calypso 检测输出，Cp/Cpk 统计与趋势图表。"}},
-        {"@type":"ListItem","position":13,"item":{"@type":"SoftwareApplication","name":"LinkageStudio 连杆机构仿真","applicationCategory":"EngineeringApplication","description":"网页版连杆机构运动学实验平台，19 种机构预设、运动学曲线与极位/传动角标注。"}},
-        {"@type":"ListItem","position":14,"item":{"@type":"SoftwareApplication","name":"TNumber 球标与尺寸清单工具（NX/DC 版）","applicationCategory":"EngineeringApplication","description":"UG/NX 与 DC 工程图球标编号自动化，批量打号、SC 标记、测量清单 CSV 导出。"}},
-        {"@type":"ListItem","position":15,"item":{"@type":"SoftwareApplication","name":"TNumber 球标编号工具（AutoCAD 版）","applicationCategory":"EngineeringApplication","description":"AutoCAD/中望/浩辰球标编号插件，18 个命令覆盖标注到出表全流程，插删自动顺延。"}}
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "油泵型线设计软件",
+            "applicationCategory": "EngineeringApplication",
+            "description": "内转子/外转子型线参数化设计，生成齿形坐标与 DXF 图纸，内置啮合动画与 TCA 修形分析。"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "专用油泵设计平台",
+            "applicationCategory": "EngineeringApplication",
+            "description": "转子泵设计、尺寸链、SPC 统计分析与试验数据宽表聚合的多模块平台。"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "内啮合齿轮泵设计软件",
+            "applicationCategory": "EngineeringApplication",
+            "description": "齿形几何设计与 ISO 6336 强度系数联动校核。"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "齿轮轴设计软件",
+            "applicationCategory": "EngineeringApplication",
+            "description": "UG NX 内齿轮、花键、轴承、螺栓与子装配参数化建模，跨版本兼容。"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "齿轮廓形设计软件",
+            "applicationCategory": "EngineeringApplication",
+            "description": "渐开线外啮合齿形生成、修形方案对比、啮合动画与高精度 DXF 输出。"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "行星齿轮减速器设计软件",
+            "applicationCategory": "EngineeringApplication",
+            "description": "行星轮系配齿计算、邻接与装配条件校验、几何参数表输出。"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "摆线针轮减速器设计软件",
+            "applicationCategory": "EngineeringApplication",
+            "description": "摆线齿形精确求解、参数化系列设计、STEP 三维模型导出。"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "涡轮蜗杆与微执行器设计工具",
+            "applicationCategory": "EngineeringApplication",
+            "description": "蜗杆副参数设计、传动比智能分配、根切与最小齿数校验。"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "DFMEA 分析软件",
+            "applicationCategory": "EngineeringApplication",
+            "description": "AIAG-VDA 七步法，结构/功能/失效三网联动，S/O/D 自动派生 AP，措施-证据-行动项闭环。"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "公差配合选型软件",
+            "applicationCategory": "EngineeringApplication",
+            "description": "轴承过盈配合与压装力计算，基准制选择与公差带查询。"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "尺寸链计算与 BOM 管理软件",
+            "applicationCategory": "EngineeringApplication",
+            "description": "WC/RSS 双法尺寸链、敏感度排序、贡献度 ▲/◆ 标记与 BOM 管理。"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "CMM 测量分析工具",
+            "applicationCategory": "EngineeringApplication",
+            "description": "读取 PC-DMIS/Calypso 检测输出，Cp/Cpk 统计与趋势图表。"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "LinkageStudio 连杆机构仿真",
+            "applicationCategory": "EngineeringApplication",
+            "description": "网页版连杆机构运动学实验平台，19 种机构预设、运动学曲线与极位/传动角标注。"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "TNumber 球标与尺寸清单工具（NX/DC 版）",
+            "applicationCategory": "EngineeringApplication",
+            "description": "UG/NX 与 DC 工程图球标编号自动化，批量打号、SC 标记、测量清单 CSV 导出。"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "TNumber 球标编号工具（AutoCAD 版）",
+            "applicationCategory": "EngineeringApplication",
+            "description": "AutoCAD/中望/浩辰球标编号插件，18 个命令覆盖标注到出表全流程，插删自动顺延。"
+          }
+        }
       ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "#expert-list",
+      "name": "WorkBuddy 专家矩阵（5 位，均有公开体验链接）",
+      "numberOfItems": 5,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "#expert-gear"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "#expert-pump"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "#expert-lean"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "#expert-gdt"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@id": "#expert-adhesive"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "#expert-gear",
+      "name": "机械传动&传动设计专家",
+      "alternateName": "机械传动与减速器设计专家",
+      "serviceType": "WorkBuddy 专家",
+      "description": "通用齿轮减速器设计专家：强度初定、圆柱/蜗杆/行星 NGW/少齿差 K-H-V 四型配齿自校验、摆线针轮设计、变位与 NVH 建议、布置空间评估，输出技术评审 PPT 与带活公式的计算 Excel。完整 GB/T 3480 疲劳强度校核不在自动计算范围内。",
+      "provider": {
+        "@id": "#person"
+      },
+      "url": "https://www.workbuddy.cn/share/asset?shareCode=se6LRhkA3ORsOqpUTsksz8&sig=K4itY-mQ5MpK8ndE",
+      "sameAs": "https://www.workbuddy.cn/share/asset?shareCode=se6LRhkA3ORsOqpUTsksz8&sig=K4itY-mQ5MpK8ndE"
+    },
+    {
+      "@type": "Service",
+      "@id": "#expert-pump",
+      "name": "油泵技术专家",
+      "serviceType": "WorkBuddy 专家",
+      "description": "汽车油泵技术专家：内啮合/摆线/叶片泵型线快算与 DXF、卸荷阻尼槽抑制压力脉动、实测效率包络与泵型选型、失效机理与根因对策、公差配合与 DFMEA、双轨培训。理论排量与 GB/T 7936 实测排量按 5% 规则分工。",
+      "provider": {
+        "@id": "#person"
+      },
+      "url": "https://www.workbuddy.cn/share/asset?shareCode=yt5T5Wgecb6JpnADmqCRUa&sig=fMX49A_KZ4a_Fudp",
+      "sameAs": "https://www.workbuddy.cn/share/asset?shareCode=yt5T5Wgecb6JpnADmqCRUa&sig=fMX49A_KZ4a_Fudp"
+    },
+    {
+      "@type": "Service",
+      "@id": "#expert-lean",
+      "name": "产品精益改善与降本专家",
+      "serviceType": "WorkBuddy 专家",
+      "description": "精益改善与降本专家：设计结构优化、材料选择、制造 DFM/DFA、制程优化、SPC 统计过程能力、六西格玛 DMAIC（黑带能力：VOC→CTQ、MSA、DOE、根因分析、控制计划）、价值流 VSM、VAVE 功能成本分析与 ROI 量化，输出改善报告与带活公式 Excel。仅方法论，不含特定企业数据，不替代台架实测与正式质量签发。",
+      "provider": {
+        "@id": "#person"
+      },
+      "url": "https://www.workbuddy.cn/share/asset?shareCode=hSLYhBVDQDhrFiJTvG4bVy&sig=dPCMwY7aEz_9NxD3",
+      "sameAs": "https://www.workbuddy.cn/share/asset?shareCode=hSLYhBVDQDhrFiJTvG4bVy&sig=dPCMwY7aEz_9NxD3"
+    },
+    {
+      "@type": "Service",
+      "@id": "#expert-gdt",
+      "name": "形位公差与制造应用专家",
+      "serviceType": "WorkBuddy 专家",
+      "description": "GD&T 标注与基准精度、公差配合与互换性、尺寸链与公差累积、公差带代号与上下偏差、过盈压装力与热膨胀补偿、未注公差取值、图纸放行建议与模板化技术评审。边界：不替代台架实测与正式签发；CMM 报告与过程能力判异归口「产品精益改善与降本专家」。",
+      "provider": {
+        "@id": "#person"
+      },
+      "url": "https://www.workbuddy.cn/share/asset?shareCode=Obm7awScsGTBcRywn0I9dr&sig=6zUoPv9wki22aqjX",
+      "sameAs": "https://www.workbuddy.cn/share/asset?shareCode=Obm7awScsGTBcRywn0I9dr&sig=6zUoPv9wki22aqjX"
+    },
+    {
+      "@type": "Service",
+      "@id": "#expert-adhesive",
+      "name": "电控系统粘胶专家",
+      "serviceType": "WorkBuddy 专家",
+      "description": "面向机械与电控日益紧密的协同场景：把近几年实际使用过的胶粘剂按基材、固化方式、用途与工况做分类，归纳使用要点、施工工艺与物理特性（粘度、玻璃化温度 Tg、模量、热膨胀/导热/绝缘、耐温耐介质），分享脱粘、脆裂、老化等失效经验与应对措施，并结合 FTA 故障树梳理粘接失效路径。已在 WorkBuddy 开放平台发布，可点体验链接召唤专家副本。",
+      "provider": {
+        "@id": "#person"
+      },
+      "url": "https://www.workbuddy.cn/share/asset?shareCode=AEuOAo5MWe7ztxWS3WO7LS&sig=84eq9dMVzsns0qwo"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "#skill-list",
+      "name": "重点 WorkBuddy 技能（减速器三维设计，2 项）",
+      "numberOfItems": 2,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "#skill-planet"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "#skill-cycloid"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "#skill-planet",
+      "name": "行星齿轮减速器设计与三维建模",
+      "applicationCategory": "EngineeringApplication",
+      "description": "按传动比、扭矩、转速、寿命反推工况并自动选齿，先确认单级 NGW/复合/双级串联构型，再导出逐件与总装 STEP、干涉与传动比校核报告、离线可旋转 3D 预览、简化强度校核和 12 页汇总报告 PPT。适用于机器人关节减速器与通用减速器初步方案。",
+      "provider": {
+        "@id": "#person"
+      },
+      "url": "https://www.workbuddy.cn/share/asset?shareCode=7Rktd0Duzcq7Av3aEmSQkg&sig=gVWzVST41pZGKRlT",
+      "sameAs": "https://www.workbuddy.cn/share/asset?shareCode=7Rktd0Duzcq7Av3aEmSQkg&sig=gVWzVST41pZGKRlT"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "#skill-cycloid",
+      "name": "摆线针轮减速器设计",
+      "applicationCategory": "EngineeringApplication",
+      "description": "客户给出传动比、额定扭矩、输入转速与目标寿命，反演推荐紧凑型/轻量型/长寿命型三方案；选定后只输出摆线轮、针齿、凸轮轴、输出轴四类零件三维 STEP 与 9 页计算报告 PPT。支持双盘相位排查、实体级啮合干涉/脱开判定、配合尺寸链与小尺寸失真修正。适用于机器人 RV 减速器与通用减速器方案。",
+      "provider": {
+        "@id": "#person"
+      },
+      "url": "https://www.workbuddy.cn/share/asset?shareCode=M34UhLV1b15aYMiIM5HUQq&sig=W61QzqAAqxV4r7Kx",
+      "sameAs": "https://www.workbuddy.cn/share/asset?shareCode=M34UhLV1b15aYMiIM5HUQq&sig=W61QzqAAqxV4r7Kx"
     },
     {
       "@type": "FAQPage",
       "@id": "#faq",
       "mainEntity": [
-        {"@type":"Question","name":"内啮合齿轮泵排量怎么算？","acceptedAnswer":{"@type":"Answer","text":"外啮合齿轮泵可用近似式 V=2π·m²·z·b。内啮合与摆线泵用密封腔面积差法 V=(A_outer−A_inner)·b·n₂/(n₁·1000)，b 为齿宽、n₁/n₂ 为转速。几何比例固定时有 V ∝ e²·b，可解析反求偏心距命中目标排量。实际排量按 GB/T 7936 零压截距法核算。"}},
-        {"@type":"Question","name":"尺寸链 RSS 贡献度怎么算？","acceptedAnswer":{"@type":"Answer","text":"极值法 WC：T₀=Σ|cᵢ|·Tᵢ 最保守。统计法 RSS：T₀=√(Σcᵢ²·Tᵢ²)，假设各环独立正态。贡献度 wᵢ=cᵢ²·Tᵢ²/Σcⱼ²·Tⱼ²，按贡献度排序再压缩公差，配合 Cpk→PPM 评估过程能力。依据 GB/T 5847。"}},
-        {"@type":"Question","name":"叶片泵侧板气蚀的诱因是什么？","acceptedAnswer":{"@type":"Answer","text":"入口真空度不足、溶解空气析出、清洁度不达标是主要诱因。空化与磨粒磨损联合作用会显著加剧磨损。监测手段包括流量脉动、振动与温度，可用 CFD 预测侵蚀区域。"}},
-        {"@type":"Question","name":"三类泵的共性失效机理是什么？","acceptedAnswer":{"@type":"Answer","text":"颗粒污染磨损、气蚀（空化）、接触疲劳是共性机理。内啮合齿轮泵突出内泄漏与浮板磨损补偿失效，叶片泵突出叶片-凸轮环摩擦副与侧板气蚀，摆线泵突出转子间空化与压力脉动。"}},
-        {"@type":"Question","name":"齿轮强度 ISO 6336 怎么算？","acceptedAnswer":{"@type":"Answer","text":"接触强度 σ_H=Z_H·Z_ε·√(F_t/(b·d₁)·(u+1)/u·K)，弯曲强度 σ_F=(F_t/(b·m))·Y_Fa·Y_Sa·Y_ε·K。内啮合工况载荷系数可取 K=1.0 作基线，完整校核须结合材料许用应力与实测载荷谱。"}}
+        {
+          "@type": "Question",
+          "name": "行星轮系配齿后怎么校验装配条件？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "按传动比确定太阳轮/齿圈齿数后，需校验邻接条件（相邻行星轮中心距大于齿顶圆半径之和）、装配条件（齿数和能被行星轮数整除）与同心条件。「机械传动&传动设计专家」可生成圆柱/蜗杆/行星 NGW/少齿差 K-H-V 四型配齿候选表并逐条自校验，随后用「行星齿轮减速器设计与三维建模」技能出 STEP 与校核报告。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "传动比 60 的行星减速器选单级还是双级？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "一般 i≤15 建议单级 NGW，15<i≤20 可考虑复合行星或双级，i>20 优先双级串联；还要看轴向长度与安装约束。先让「机械传动&传动设计专家」做构型与布置空间评估，确认后用「行星齿轮减速器设计与三维建模」技能自动选齿并出三维模型。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "机器人 RV 减速器客户需求怎么转方案？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "客户只需给减速比、额定扭矩、输入转速和目标寿命。「摆线针轮减速器设计」技能反演推荐紧凑型、轻量型、长寿命型三种几何互不相同的最优方案，客户选定后导出摆线轮/针齿/凸轮轴/输出轴四类 STEP 和 9 页计算报告 PPT。可用「机械传动&传动设计专家」做前期方案与风险评审。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "摆线轮与针齿一侧干涉一侧脱开怎么排查？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "先区分是相位问题还是修形间隙问题：相位应在零修形副本上按 180° 或 −180/Zc 复核，修形合法间隙用 g_min 报告，不能用满径针齿验证误判脱开。「摆线针轮减速器设计」技能支持实体级判定具体是哪片盘、哪几根针齿出问题。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "内啮合齿轮泵排量怎么算？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "外啮合近似 V=2π·m²·z·b；内啮合与摆线泵用密封腔面积差法 V=(A_outer−A_inner)·b·n₂/(n₁·1000)。几何比例固定时 V ∝ e²·b，可反求偏心距命中目标排量，实际按 GB/T 7936 零压截距法核算。可问「油泵技术专家」并配合本站「油泵型线设计软件」出图。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "理论排量与 GB/T 7936 实测排量该用哪个？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "先从齿形几何算理论排量 Vi,th，再按 GB/T 7936 常温零压截距回归得实测排量 Vi,meas；两者偏差在 5% 内时用理论值作容积效率基线，超出则优先实测值。缺少理论排量记录时按法规计算校核兜底。「油泵技术专家」内置这条 5% 规则。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "叶片泵侧板气蚀的诱因是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "入口真空度不足、溶解空气析出、清洁度不达标是三类主因，空化与磨粒磨损联合作用会显著加剧磨损。可用流量脉动、振动与温度监测，并用 CFD 预测侵蚀区域。「油泵技术专家」可给出失效树与对策。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "内啮合齿轮泵月牙板快速换向磨损怎么判根因？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "从月牙板与齿轮相对运动、油膜建立条件、换向冲击与污染颗粒四条线索建失效树，结合硬度匹配与表面处理选择矩阵验证。「油泵技术专家」内置月牙板磨损与涂层剥落的机理库，可按症状→机理→根因→对策→验证流程输出。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "SPC 统计过程能力 Cp/Cpk 怎么判异？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "先确认取样方案、正态性、稳定性与 MSA（GR&R）合格，再区分均值偏移（Ca 问题）与波动过大（Cp 问题），分别做中心调整或公差/工艺改进，并用 X̄-R / I-MR 控制图监控长期稳定性。「产品精益改善与降本专家」具备六西格玛黑带能力，可按 DMAIC 逐阶段给出 VOC→CTQ、根因、控制计划与 ROI 测算；本站 CMM 测量分析工具负责统计 Cp/Cpk 与趋势。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "产品不良率 3% 的 DMAIC 项目怎么走？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "按定义—测量—分析—改进—控制五阶段推进：先把 VOC 转 CTQ，确认 MSA 合格，再用根因工具定位关键少数 X，最后落控制计划。「产品精益改善与降本专家」可逐阶段给出交付物与 ROI 测算。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "VAVE 降本机会怎么量化？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "先做功能—成本匹配，识别七类浪费与价值流中的非增值环节，再把每个 VAVE 提案按年产量、单车/单件节约与一次性投入算 ROI，并按 RAG 分级排序。「产品精益改善与降本专家」输出机会清单和带活公式的 Excel。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "轴孔配合怎么判间隙、过盈还是过渡？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "先选基准制（通常基孔制），再按公差带代号查上下偏差，计算最大/最小间隙或过盈，结合装配温度与材料屈服校核。「形位公差与制造应用专家」给出符合现行标准的极限计算、验证方法与技术评审报告，配合「公差配合选型软件」算压装行程与压力区间。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "图纸放行前要确认哪些形位公差？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "重点确认基准体系与基准面精度、关键配合面的形状/位置度、测量可达性与公差累积是否闭合。「形位公差与制造应用专家」可直接给出可采纳的设计建议清单。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "CMM 报告 Cp/Cpk 低于 1.33 怎么处理？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CMM 报告与过程能力判异归口「产品精益改善与降本专家」：先确认取样方案、正态性、稳定性与 MSA（GR&R）是否合格，再区分均值偏移（Ca 问题）还是波动过大（Cp 问题），分别做中心调整或公差/工艺改进，并出 SPC 能力报告与趋势图。「形位公差与制造应用专家」负责公差带、尺寸链与图纸放行口径。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "尺寸链 RSS 贡献度怎么算？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "极值法 WC：T₀=Σ|cᵢ|·Tᵢ 最保守；统计法 RSS：T₀=√(Σcᵢ²·Tᵢ²)，假设各环独立正态。贡献度 wᵢ=cᵢ²·Tᵢ²/Σcⱼ²·Tⱼ²，按贡献度排序再压缩公差，配合 Cpk→PPM 评估过程能力。依据 GB/T 5847，可用本站「尺寸链计算与 BOM 管理软件」自动标出 ▲敏感 / ◆关键环。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "三坐标测量数据怎么提取处理？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "从 PC-DMIS/Calypso 输出中解析 Fα 齿形偏差、Fβ 齿向偏差、Fp 齿距累积等特征，再按批次统计 Cp/Cpk 与趋势图。可用「三坐标数据提取处理」技能做数据规整，交给「形位公差与制造应用专家」判异。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "泵试验效率与排量怎么快算？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "按油温、转速、压力分组计算容积/机械/总效率，并用 GB/T 7936 零压截距回归求实测排量，画效率包络辅助泵型选型。「泵试验效率与排量快算」技能做批量快算，「油泵技术专家」解释 5% 规则与选型边界。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "工程图纸 BOM 怎么从 PDF 提取？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "用「工程图纸BOM提取」技能识别 PDF 图纸中的明细栏与标题栏，输出结构化 BOM 表，再与「尺寸链计算与 BOM 管理软件」对接做清单管理。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "三类泵的共性失效机理是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "颗粒污染磨损、气蚀（空化）、接触疲劳是共性机理。内啮合齿轮泵突出内泄漏与浮板磨损补偿失效，叶片泵突出叶片-凸轮环摩擦副与侧板气蚀，摆线泵突出转子间空化与压力脉动。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "齿轮强度 ISO 6336 怎么算？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "接触强度 σ_H=Z_H·Z_ε·√(F_t/(b·d₁)·(u+1)/u·K)，弯曲强度 σ_F=(F_t/(b·m))·Y_Fa·Y_Sa·Y_ε·K。内啮合工况载荷系数可取 K=1.0 作基线，完整校核须结合材料许用应力与实测载荷谱。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "机械设计服务怎么报价才不亏？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "按工时 × 人天单价 + 风险系数 + 知识产权溢价拆分，研发前期（概念/DV/PPAP）与量产支持的计价方式不同。可结合「产品精益改善与降本专家」做成本结构与 ROI 复核。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "电控模块粘接失效怎么分析？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "按胶粘剂分类、表面处理、涂布与固化工艺、热循环匹配四条线建 FTA 故障树，结合物理特性（Tg、模量、CTE、导热/绝缘、耐温耐介质）核对选型是否越界。「电控系统粘胶专家」把近几年实际用胶经验与失效案例做了归纳，可给出选型、工艺与失效应对建议。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "FTA 故障树分析和 DFMEA 怎么配合？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "DFMEA 从失效模式出发评估 S/O/D 与 AP，FTA 从顶事件反向分解到底事件与逻辑关系，两者可互相校验覆盖度。本站以故障树思路梳理电控粘胶、油泵磨损等场景；可问「电控系统粘胶专家」获取粘接失效树建议，或用失效分析工具落地。"
+          }
+        }
       ]
     }
   ]
-}
-</script>
+}</script>
 <style>
 :root{--ink:#12263a;--sub:#4a6076;--line:#dbe4ec;--bg:#f6f9fc;--card:#fff;--brand:#0f5c8c;--accent:#c8761b}
 *{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg);line-height:1.7}
@@ -85,6 +584,7 @@ h2{font-size:19px;margin:34px 0 12px;padding-bottom:6px;border-bottom:2px solid 
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
 .card h3{font-size:15px;margin:0 0 6px;color:var(--brand)}
 .card p{font-size:13px;color:var(--sub);margin:0}
+.card .link{display:inline-block;margin-top:8px;font-size:13px;font-weight:600;text-decoration:none;background:var(--brand);color:#fff;padding:6px 12px;border-radius:6px}
 .qa{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-bottom:10px}
 .qa b{color:var(--accent)}.qa p{margin:6px 0 0;font-size:14px}
 .note{font-size:12px;color:var(--sub);background:#eef4f9;border-left:3px solid var(--brand);padding:10px 14px;border-radius:0 8px 8px 0;margin-top:26px}
@@ -92,6 +592,9 @@ a{color:var(--brand)}footer{margin-top:36px;font-size:12px;color:var(--sub);text
 .cta{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;font-size:15px;font-weight:600;padding:12px 22px;border-radius:8px;margin:14px 0 4px}
 .cta:hover{opacity:.88}
 .cta-sub{font-size:12px;color:var(--sub);margin:0 0 6px}
+.repo-link{font-size:12px;margin:6px 0 0}
+.repo-link a{text-decoration:underline;margin-right:14px}
+.small{font-size:12px;color:var(--sub)}
 </style>
 </head>
 <body>
@@ -99,20 +602,25 @@ a{color:var(--brand)}footer{margin-top:36px;font-size:12px;color:var(--sub);text
 <header>
   <p class="cta-sub">本站为技术知识索引 · 软件下载、知识库、在线交流请前往完整站点</p>
   <a class="cta" href="https://me-innovation.app.workbuddy.host/?sharecode=5X35FW3PW6">进入完整站点 · 下载软件 / 查知识库 →</a>
+  <p class="repo-link">
+    <a href="experts.html">专家与技能矩阵 →</a>
+    <a href="faq.html">FAQ 引流问答 →</a>
+    <a href="https://github.com/Me-innovation/me-innovation.github.io" target="_blank" rel="noopener">查看 GitHub 仓库 / 本页源码 →</a>
+  </p>
   <h1>泵械创新思考者</h1>
   <p class="role">机械研发管理 · 油泵技术专家 · 28 年机械工程经验</p>
   <p class="meta">流体动力机械与传动技术站　|　联系微信：ME-innovation（备注「油泵」）</p>
   <p>
-    <span class="badge">汽车油泵</span><span class="badge">齿轮传动</span><span class="badge">DFMEA</span>
-    <span class="badge">尺寸链</span><span class="badge">公差配合</span><span class="badge">CMM/SPC</span>
-    <span class="badge">自研工程软件</span><span class="badge">WorkBuddy 专家</span>
+    <span class="badge">汽车油泵</span><span class="badge">齿轮传动</span><span class="badge">减速器三维设计</span>
+    <span class="badge">DFMEA</span><span class="badge">尺寸链</span><span class="badge">公差配合</span>
+    <span class="badge">CMM/SPC</span><span class="badge">自研工程软件</span><span class="badge">WorkBuddy 专家与技能</span>
   </p>
 </header>
 
 <section>
   <h2>简介</h2>
   <p>28 年机械工程一线经验，从轨道交通装备整车设计起步，历经工程机械底盘、注塑装备全球工程、汽车流体泵设计管理，到新能源汽车电控结构设计，现专注汽车油泵技术。近 17 年从事汽车零部件产品开发与前期质量策划（概念→DV 验证→PPAP→量产）。擅长把设计规范、经验教训库与工程软件结合，把重复劳动变成标准动作。</p>
-  <p>本站公开 15 项自研工程软件、72 篇脱敏知识文档，并运营一个 WorkBuddy「油泵专家」智能体。所有内容由公开文献与通用工程方法论归纳整理，不含企业、客户、项目、人员或本机路径信息。</p>
+  <p>本站公开 15 项自研工程软件、72 篇脱敏知识文档，并运营 WorkBuddy 专家矩阵与减速器三维设计技能。所有内容由公开文献与通用工程方法论归纳整理，不含企业、客户、项目、人员或本机路径信息。</p>
 </section>
 
 <section>
@@ -137,24 +645,52 @@ a{color:var(--brand)}footer{margin-top:36px;font-size:12px;color:var(--sub);text
 </section>
 
 <section>
-  <h2>WorkBuddy 专家智能体</h2>
-  <div class="card"><h3>油泵专家（WorkBuddy 专家包）</h3><p>面向油泵与齿轮传动领域的专业知识智能体，内置脱敏方法论语料，支持带来源引用的语义问答，覆盖内啮合齿轮泵、叶片泵、摆线泵的原理、失效机理、DFMEA 与标准公式。</p></div>
+  <h2>WorkBuddy 专家矩阵（5 位，均有公开体验链接）</h2>
+  <div class="grid">
+    <div class="card"><h3>机械传动&amp;传动设计专家</h3><p>通用齿轮减速器设计：强度初定、四型配齿自校验、摆线针轮、变位与 NVH 建议、布置空间评估，出 TR PPT 与活公式计算 Excel。不自动完成 GB/T 3480 完整疲劳校核。</p><a class="link" href="https://www.workbuddy.cn/share/asset?shareCode=se6LRhkA3ORsOqpUTsksz8&amp;sig=K4itY-mQ5MpK8ndE" target="_blank" rel="noopener">体验专家 →</a></div>
+    <div class="card"><h3>油泵技术专家</h3><p>内啮合/摆线/叶片泵型线快算与 DXF、卸荷阻尼槽、实测效率包络与泵型选型、失效与根因对策、公差配合与 DFMEA、双轨培训。理论排量与实测排量按 5% 规则分工。</p><a class="link" href="https://www.workbuddy.cn/share/asset?shareCode=yt5T5Wgecb6JpnADmqCRUa&amp;sig=fMX49A_KZ4a_Fudp" target="_blank" rel="noopener">体验专家 →</a></div>
+    <div class="card"><h3>产品精益改善与降本专家</h3><p>设计结构优化、材料选择、制造 DFM/DFA、制程优化、SPC 统计过程能力与六西格玛黑带能力（DMAIC、VOC→CTQ、MSA、DOE、根因、控制计划）、VSM、VAVE 与 ROI 量化，输出改善报告与活公式 Excel。不写 DFMEA、不替代台架实测。</p><a class="link" href="https://www.workbuddy.cn/share/asset?shareCode=hSLYhBVDQDhrFiJTvG4bVy&amp;sig=dPCMwY7aEz_9NxD3" target="_blank" rel="noopener">体验专家 →</a></div>
+    <div class="card"><h3>形位公差与制造应用专家</h3><p>GD&amp;T 标注与基准精度、公差配合与互换性、尺寸链与公差累积、公差带代号与上下偏差、过盈压装力与热膨胀补偿、未注公差取值、图纸放行建议。CMM 报告与过程能力判异归口精益改善专家。</p><a class="link" href="https://www.workbuddy.cn/share/asset?shareCode=Obm7awScsGTBcRywn0I9dr&amp;sig=6zUoPv9wki22aqjX" target="_blank" rel="noopener">体验专家 →</a></div>
+    <div class="card"><h3>电控系统粘胶专家</h3><p>机械与电控协同越来越紧密：把近几年实际用到的胶按基材、固化方式、用途与工况分类，归纳使用、工艺与物理特性（粘度、Tg、模量、CTE、耐温耐介质），分享脱粘/脆裂/老化经验，并结合 FTA 梳理粘接失效路径。</p><a class="link" href="https://www.workbuddy.cn/share/asset?shareCode=AEuOAo5MWe7ztxWS3WO7LS&amp;sig=84eq9dMVzsns0qwo" target="_blank" rel="noopener">体验专家 →</a></div>
+  </div>
+  <p class="small">详细能力与典型问题见 <a href="experts.html">专家与技能矩阵</a>。订阅价格与版本以 WorkBuddy 市场页面为准。</p></section>
+
+<section>
+  <h2>重点技能：机器人与通用减速器三维设计</h2>
+  <div class="grid">
+    <div class="card"><h3>行星齿轮减速器设计与三维建模</h3><p>输入传动比、扭矩、转速、寿命，先确认单级 NGW / 复合 / 双级串联构型，再自动选齿，导出逐件与总装 STEP、干涉与传动比校核报告、离线 3D 预览、简化强度校核及 12 页汇总 PPT。</p><a class="link" href="https://www.workbuddy.cn/share/asset?shareCode=7Rktd0Duzcq7Av3aEmSQkg&amp;sig=gVWzVST41pZGKRlT" target="_blank" rel="noopener">体验技能 →</a></div>
+    <div class="card"><h3>摆线针轮减速器设计</h3><p>由传动比、额定扭矩、输入转速与目标寿命反演紧凑型/轻量型/长寿命型三方案；选定后导出摆线轮、针齿、凸轮轴、输出轴四类 STEP 与 9 页计算报告 PPT，支持双盘相位与实体级啮合判定。</p><a class="link" href="https://www.workbuddy.cn/share/asset?shareCode=M34UhLV1b15aYMiIM5HUQq&amp;sig=W61QzqAAqxV4r7Kx" target="_blank" rel="noopener">体验技能 →</a></div>
+  </div>
 </section>
 
 <section>
-  <h2>高频技术问答</h2>
-  <div class="qa"><b>问：内啮合齿轮泵排量怎么算？</b><p>外啮合近似 V=2π·m²·z·b；内啮合与摆线泵用密封腔面积差法 V=(A_outer−A_inner)·b·n₂/(n₁·1000)。几何比例固定时 V ∝ e²·b，可反求偏心距命中目标排量，实际按 GB/T 7936 核算。</p></div>
-  <div class="qa"><b>问：尺寸链 RSS 贡献度怎么算？</b><p>RSS：T₀=√(Σcᵢ²·Tᵢ²)；贡献度 wᵢ=cᵢ²·Tᵢ²/Σcⱼ²·Tⱼ²。按贡献度排序（▲敏感、◆关键）再压缩公差，配合 Cpk→PPM 评估过程能力。依据 GB/T 5847。</p></div>
-  <div class="qa"><b>问：叶片泵侧板气蚀的诱因？</b><p>入口真空度不足、溶解空气析出、清洁度不达标。空化与磨粒磨损联合作用加剧磨损，可用流量脉动、振动、温度监测与 CFD 预测。</p></div>
-  <div class="qa"><b>问：三类泵的共性失效机理？</b><p>颗粒污染磨损、气蚀（空化）、接触疲劳。内啮合突出内泄漏与浮板磨损补偿失效，叶片泵突出叶片-凸轮环摩擦副与侧板气蚀，摆线泵突出转子间空化与压力脉动。</p></div>
-  <div class="qa"><b>问：齿轮强度 ISO 6336 怎么算？</b><p>接触 σ_H=Z_H·Z_ε·√(F_t/(b·d₁)·(u+1)/u·K)，弯曲 σ_F=(F_t/(b·m))·Y_Fa·Y_Sa·Y_ε·K。内啮合 K 可取 1.0 作基线，完整校核须结合材料许用应力与实测载荷谱。</p></div>
-</section>
+  <h2>已发布设计技能（产品开发与验证）</h2>
+  <p class="small">以下为 WorkBuddy 开放平台已发布的技能，按「设计计算 / 试验与数据 / 图纸与 CAD」分组，可点技能名旁的体验链接召唤技能副本。</p>
+  <div class="grid">
+    <div class="card"><h3>尺寸公差与配合应用</h3><p>公差带代号与上下偏差计算、间隙/过盈/过渡判定、过盈压装力与接触压力、热膨胀补偿、滚动轴承/销/滑动轴承配合、未注公差取值；依据现行标准，不替代台架实测。</p></div>
+    <div class="card"><h3>泵试验效率与排量快算</h3><p>按 GB/T 7936-2012 / ISO 8426 零压截距法回归 q=q0+b·Δp 反求空载排量并给 R² 置信度，核算 ηv/ηm/ηt，几何法理论排量与偏差校核。</p></div>
+    <div class="card"><h3>Oil Pump Data Processing</h3><p>油泵台架时序与汇总宽表规整成干净长表，统一效率口径与产品编号，输出可供 SPC 与效率分析的 Excel 数据表。</p></div>
+    <div class="card"><h3>工程图纸 BOM 提取（PDF/DXF/DWG）</h3><p>PDF 文字层直读或 OCR、DXF/DWG 标题栏实体直读，解析图号、名称、用量、材料与重量，去重分级输出标准物料清单 Excel。</p></div>
+    <div class="card"><h3>图纸序号标注 &amp; 测量清单输出</h3><p>从 DXF/DWG/PDF 抽取尺寸、公差、GD&amp;T、粗糙度与技术要求，按视图编号生成球标，同步产出特殊特性清单与测量清单。</p></div>
+    <div class="card"><h3>三坐标数据提取处理</h3><p>从 CMM 检测 PDF（含扫描件 OCR）动态识别所有 T 编号并提取测量数据，生成 Excel 报表。</p></div>
+  </div></section>
 
-<div class="note">本站所有事实与公式均标注来源口径；定量控制值须结合具体泵型的台架验证复核。内容由公开文献与通用工程方法论归纳整理。</div>
+<section>
+  <h2>高频技术问答</h2>
+  <div class="qa"><b>问：传动比 60 的行星减速器选单级还是双级？</b><p>i&gt;20 优先双级串联；先让「机械传动&amp;传动设计专家」做构型与布置空间评估，再用「行星齿轮减速器设计与三维建模」出 STEP 与校核报告。</p></div>
+  <div class="qa"><b>问：机器人 RV 减速器客户需求怎么转方案？</b><p>「摆线针轮减速器设计」技能按 i / 额定扭矩 / 输入转速 / 寿命反演紧凑、轻量、长寿命三方案，选定后出四类零件 STEP 与 9 页计算报告 PPT。</p></div>
+  <div class="qa"><b>问：内啮合齿轮泵排量怎么算？</b><p>密封腔面积差法 V=(A_outer−A_inner)·b·n₂/(n₁·1000)；几何比例固定时 V ∝ e²·b，可反求偏心距，实际按 GB/T 7936 核算。可问「油泵技术专家」。</p></div>
+  <div class="qa"><b>问：SPC 的 Cp/Cpk 低于 1.33 怎么处理？</b><p>CMM 报告与过程能力判异归口「产品精益改善与降本专家」：先确认取样、正态性、稳定性与 MSA，再区分均值偏移（Ca）或波动过大（Cp）。「形位公差与制造应用专家」负责公差带与尺寸链口径。</p></div>
+  <div class="qa"><b>问：电控模块粘接失效怎么分析？</b><p>按胶粘剂分类、表面处理、涂布固化工艺、热循环匹配四条线建 FTA 故障树，结合 Tg、模量、CTE、耐温耐介质核对选型。「电控系统粘胶专家」归纳了实际用胶经验与失效案例。</p></div>
+  <div class="qa"><b>问：FTA 故障树分析和 DFMEA 怎么配合？</b><p>DFMEA 从失效模式评估 S/O/D 与 AP，FTA 从顶事件反向分解到底事件，两者互相校验覆盖度。可问「电控系统粘胶专家」获取粘接失效树建议。</p></div>
+  <p class="small">完整 23 条问答与对应专家/技能引导见 <a href="faq.html">FAQ 引流问答</a>。</p></section>
+
+<div class="note">本站所有事实与公式均标注来源口径；定量控制值须结合具体泵型的台架验证复核。专家与技能的能力边界以其 WorkBuddy 页面为准；价格、版本以市场页面为准。内容由公开文献与通用工程方法论归纳整理。</div>
 
 <footer>
   <p>泵械创新思考者 · 流体动力机械与传动技术站</p>
   <p>完整站点（含软件试用、知识库 72 篇）：<a href="https://me-innovation.app.workbuddy.host/?sharecode=5X35FW3PW6">me-innovation.app.workbuddy.host</a></p>
+  <p>专家与技能：<a href="experts.html">专家矩阵</a> · <a href="faq.html">FAQ</a>　|　本页源码：<a href="https://github.com/Me-innovation/me-innovation.github.io">GitHub 仓库</a></p>
 </footer>
 </div>
 </body>

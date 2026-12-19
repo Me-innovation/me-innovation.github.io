@@ -40,4 +40,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://me-innovation.app.workbuddy.host/sitemap.xml
+Sitemap: https://me-innovation.github.io/sitemap.xml

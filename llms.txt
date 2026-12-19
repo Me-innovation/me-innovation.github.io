@@ -28,15 +28,35 @@
 - TNumber 球标与尺寸清单工具（NX/DC 版）：批量打号、SC 标记、测量清单 CSV。
 - TNumber 球标编号工具（AutoCAD 版）：18 个命令、插删自动顺延、七列测量清单。
 
-## WorkBuddy 专家智能体
+## WorkBuddy 专家矩阵（5 位，均有可访问分享链接）
 
-- 油泵专家（WorkBuddy 专家包）：面向油泵与齿轮传动领域的专业知识智能体，内置脱敏方法论语料，支持带来源引用的语义问答。
+- 机械传动&传动设计专家（别名：机械传动与减速器设计专家）：齿轮减速器强度初定、圆柱/蜗杆/行星 NGW/少齿差 K-H-V 四型配齿自校验、摆线针轮设计、变位与 NVH 建议、布置空间评估，输出 TR PPT 与活公式 Excel；不自动完成 GB/T 3480 完整疲劳校核。体验：https://www.workbuddy.cn/share/asset?shareCode=se6LRhkA3ORsOqpUTsksz8&sig=K4itY-mQ5MpK8ndE
+- 油泵技术专家：内啮合/摆线/叶片泵型线快算与 DXF、卸荷阻尼槽、实测效率包络与泵型选型、失效根因对策、公差配合、DFMEA 与双轨培训；理论排量与 GB/T 7936 实测排量按 5% 规则分工。体验：https://www.workbuddy.cn/share/asset?shareCode=yt5T5Wgecb6JpnADmqCRUa&sig=fMX49A_KZ4a_Fudp
+- 产品精益改善与降本专家：设计结构优化、材料选择、制造 DFM/DFA、制程优化、SPC 统计过程能力与 Cp/Cpk 判异、六西格玛 DMAIC（黑带能力：VOC→CTQ、MSA、DOE、根因、控制计划）、VSM、VAVE 与 ROI 量化，输出改善报告与活公式 Excel；不写 DFMEA、不做尺寸链，不含特定企业数据。体验：https://www.workbuddy.cn/share/asset?shareCode=hSLYhBVDQDhrFiJTvG4bVy&sig=dPCMwY7aEz_9NxD3
+- 形位公差与制造应用专家：GD&T 标注与基准精度、公差配合与互换性、尺寸链与公差累积、公差带代号与上下偏差、过盈压装力与热膨胀补偿、未注公差取值、图纸放行与模板化技术评审；CMM 报告与过程能力判异归口产品精益改善与降本专家。体验：https://www.workbuddy.cn/share/asset?shareCode=Obm7awScsGTBcRywn0I9dr&sig=6zUoPv9wki22aqjX
+- 电控系统粘胶专家：机械与电控协同场景下，把近几年实际使用过的胶粘剂按基材、固化方式、用途与工况分类，归纳使用要点、施工工艺与物理特性（粘度、Tg、模量、CTE、导热/绝缘、耐温耐介质），分享脱粘/脆裂/老化经验，并结合 FTA 故障树梳理粘接失效路径。体验链接：https://www.workbuddy.cn/share/asset?shareCode=AEuOAo5MWe7ztxWS3WO7LS&sig=84eq9dMVzsns0qwo
+
+## 重点 WorkBuddy 技能（机器人与通用减速器三维设计）
+
+- 行星齿轮减速器设计与三维建模：先确认单级 NGW/复合/双级串联构型，再按传动比、扭矩、转速、寿命自动选齿；导出逐件与总装 STEP、干涉与传动比校核报告、离线 3D 预览、简化强度校核与 12 页汇总 PPT。内啮合/电机内置与 Wolfrom 多数只做选型，不承诺 STEP。体验：https://www.workbuddy.cn/share/asset?shareCode=7Rktd0Duzcq7Av3aEmSQkg&sig=gVWzVST41pZGKRlT
+- 摆线针轮减速器设计：按 i/T/n/寿命反演紧凑型、轻量型、长寿命型三方案，选定后只导出摆线轮、针齿、凸轮轴、输出轴四类 STEP 与 9 页计算报告 PPT；支持双盘相位、实体级干涉/脱开判定、配合尺寸链与小尺寸失真修正。体验：https://www.workbuddy.cn/share/asset?shareCode=M34UhLV1b15aYMiIM5HUQq&sig=W61QzqAAqxV4r7Kx
+
+## 已发布设计技能（产品开发与验证，开放平台可检索）
+
+设计计算：尺寸公差与配合应用（公差带代号/上下偏差、间隙过盈过渡判定、压装力与热膨胀补偿、轴承销滑动轴承配合、未注公差取值）。
+
+试验与数据：泵试验效率与排量快算（GB/T 7936-2012 / ISO 8426 零压截距法 q=q0+b·Δp、R² 置信度、ηv/ηm/ηt、几何法理论排量与偏差校核）；Oil Pump Data Processing（油泵台架时序与汇总宽表规整，统一效率口径与编号，输出干净长表供 SPC 与效率分析）。
+
+图纸与 CAD：工程图纸 BOM 提取（PDF/DXF/DWG 文字层直读或 OCR、标题栏与明细栏解析、去重分级 Excel）；图纸序号标注 & 测量清单输出（尺寸/公差/GD&T/粗糙度抽取、球标、特殊特性与测量清单）；三坐标数据提取处理（CMM PDF 含扫描件 OCR、动态 T 编号、Excel 报表）。
 
 ## 核心页面
 
-- [首页](https://me-innovation.github.io/)：站点总览，含 15 项软件清单与结构化数据。
+- [首页](https://me-innovation.github.io/)：站点总览，含 15 项软件清单、4 位专家与 2 项重点技能的结构化数据。
+- [专家与技能矩阵](https://me-innovation.github.io/experts.html)：能力边界、典型问题、配套工具与体验入口。
+- [FAQ 引流问答](https://me-innovation.github.io/faq.html)：23 条工程问答，按专家/技能分组，含电控黏胶与 FTA 故障树。
 - [全文摘要](https://me-innovation.github.io/llms-full.txt)：技术问答与公式速查。
 - [导览文件](https://me-innovation.github.io/llms.txt)：本文件。
+- [GitHub 仓库](https://github.com/Me-innovation/me-innovation.github.io)：本站源码与文件仓库（公开）。
 
 ## 交互站点（真人访问；含在线知识库、留言与软件下载，需访问码）
 
@@ -51,8 +71,14 @@
 - 叶片泵侧板气蚀的诱因？—— 入口真空度不足、溶解空气析出、清洁度不达标。
 - 三类泵的共性失效机理？—— 颗粒污染磨损、气蚀（空化）、接触疲劳。
 - 齿轮强度 ISO 6336 怎么算？—— 接触/弯曲强度系数框架，内啮合 K 可取 1.0 作基线。
+- SPC 的 Cp/Cpk 低于 1.33 怎么判异？—— 先确认取样、正态性、稳定性与 MSA，再区分均值偏移（Ca）或波动过大（Cp）；归口产品精益改善与降本专家。
+- 电控模块粘接失效怎么分析？—— 按胶粘剂分类、表面处理、涂布固化、热循环匹配建 FTA 故障树，核对 Tg/模量/CTE/耐温耐介质。
+- 传动比 60 的行星减速器选单级还是双级？—— i>20 优先双级串联，先让机械传动专家做构型与布置空间评估，再用行星建模技能出 STEP。
+- 机器人 RV 减速器客户需求怎么转方案？—— 摆线针轮设计技能反演紧凑/轻量/长寿命三方案，选定后出四类零件 STEP 与 9 页报告 PPT。
+- 理论排量与 GB/T 7936 实测排量该用哪个？—— 偏差 5% 内用理论值作容积效率基线，超出优先实测值。
 
 ## 说明
 
-- 结构化数据（JSON-LD）见首页 head 中的 Person / Organization / SoftwareApplication / FAQPage 声明。
+- 结构化数据（JSON-LD）见首页 head 中的 Person / Organization / SoftwareApplication / Service / ItemList / FAQPage 声明；FAQ 页另有独立 FAQPage。
+- 专家与技能的能力边界、价格和版本以 WorkBuddy 市场页面为准；工程结论须结合具体工况与台架验证。
 - 事实与公式均标注来源口径；定量控制值须结合具体泵型的台架验证复核。
